@@ -1,4 +1,4 @@
-node_modules/
+node_modules
 dist/
 dreamina_state.json
 dreamina_alpha3_state.json
