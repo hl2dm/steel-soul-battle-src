@@ -1,0 +1,30 @@
+node_modules/
+dist/
+dreamina_state.json
+dreamina_alpha3_state.json
+.voice_state/
+__pycache__/
+# legacy generation scripts from an earlier pass (unverified, not part of the method)
+/gen_sd_and_portraits.py
+/prep_sd_sakuga_videos.py
+/run_alpha3_dreamina.py
+/setup_alpha3_dreamina.py
+# superseded takes that the player no longer loads
+public/dreamina_assets/vid_01_katana_thrust.mp4
+public/dreamina_assets/vid_02_awakening_lightning.mp4
+public/dreamina_assets/vid_03_light_pillar.mp4
+public/dreamina_assets/vid_03k_light_pillar_katana.mp4
+public/dreamina_assets/vid_06_crossed_arms_finale.mp4
+public/dreamina_assets/vid_sdn_3_explode.mp4
+public/dreamina_assets/vid_sd_act1_clash.mp4
+public/dreamina_assets/vid_sd_act5_explode.mp4
+public/dreamina_assets/kf2_standoff.png
+public/dreamina_assets/kf3_standoff.png
+public/dreamina_assets/kf4_standoff.png
+public/dreamina_assets/kf5_standoff.png
+public/dreamina_assets/kf_sd_*.png
+public/dreamina_assets/img_04k_light_pillar_katana.png
+
+.vite/
+*.log
+tmp/

@@ -1,0 +1,37 @@
+{
+  "images": {
+    "img_01_space_standoff": "/dreamina_assets/img_01_space_standoff.png",
+    "img_02_pilot_cutin": "/dreamina_assets/img_02_pilot_cutin.png",
+    "img_03_golden_eyes_slit": "/dreamina_assets/img_03_golden_eyes_slit.png",
+    "img_04_light_pillar": "/dreamina_assets/img_04_light_pillar.png",
+    "img_05_genga_ink_roar": "/dreamina_assets/img_05_genga_ink_roar.png",
+    "img_06_colossal_cleave": "/dreamina_assets/img_06_colossal_cleave.png",
+    "img_07_crossed_arms_finale": "/dreamina_assets/img_07_crossed_arms_finale.png",
+    "portrait_pilot_calm": "/dreamina_assets/portrait_pilot_calm.png",
+    "portrait_pilot_smirk": "/dreamina_assets/portrait_pilot_smirk.png",
+    "portrait_pilot_grit": "/dreamina_assets/portrait_pilot_grit.png",
+    "portrait_enemy_damaged": "/dreamina_assets/portrait_enemy_damaged.png",
+    "sd_hero_idle": "/dreamina_assets/sd_hero_idle.png",
+    "sd_hero_slash": "/dreamina_assets/sd_hero_slash.png",
+    "sd_hero_crossed": "/dreamina_assets/sd_hero_crossed.png",
+    "sd_enemy": "/dreamina_assets/sd_enemy.png",
+    "bg_sd_space_arena": "/dreamina_assets/bg_sd_space_arena.png",
+    "portrait_pilot2_roar": "/dreamina_assets/portrait_pilot2_roar.png",
+    "portrait_pilot2_awaken": "/dreamina_assets/portrait_pilot2_awaken.png",
+    "portrait_pilot2_charge": "/dreamina_assets/portrait_pilot2_charge.png",
+    "portrait_pilot2_serene": "/dreamina_assets/portrait_pilot2_serene.png"
+  },
+  "videos": {
+    "vid_04_genga_impact_roar": "/dreamina_assets/vid_04_genga_impact_roar.mp4",
+    "vid_05_colossal_cleave": "/dreamina_assets/vid_05_colossal_cleave.mp4",
+    "vid_sdn_1_charge": "/dreamina_assets/vid_sdn_1_charge.mp4",
+    "vid_sdn_2_slash": "/dreamina_assets/vid_sdn_2_slash.mp4",
+    "vid_01g_blade_assembly": "/dreamina_assets/vid_01g_blade_assembly.mp4",
+    "vid_03e_eyes_awaken": "/dreamina_assets/vid_03e_eyes_awaken.mp4",
+    "vid_03g_takeoff": "/dreamina_assets/vid_03g_takeoff.mp4",
+    "vid_03h_pillar_ascent": "/dreamina_assets/vid_03h_pillar_ascent.mp4",
+    "vid_sdn_0_flyin": "/dreamina_assets/vid_sdn_0_flyin.mp4",
+    "vid_sdn_4_explode": "/dreamina_assets/vid_sdn_4_explode.mp4",
+    "vid_sdn_5_sheathe": "/dreamina_assets/vid_sdn_5_sheathe.mp4"
+  }
+}

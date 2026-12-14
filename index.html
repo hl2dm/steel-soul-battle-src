@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>鋼魂戰線 — 斷嶽「破城太刀・天裂」戰鬥演出</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="gen-badge">原創戰術RPG戰鬥演出</span><span id="ver-badge" class="ver-badge">Grok Imagine 版</span>
+          <h1 id="page-title">鋼魂戰線 — 斷嶽（右方我軍）VS 赫鴉・改（左方敵軍）「破城太刀・天裂」</h1>
+        </div>
+        <div class="toolbar">
+          <button id="btn-version" type="button" class="version-btn" title="切換同一時間軸的兩版影片 (V)">🎬 影片版本：Grok Imagine ⇄ 點擊切換 Seedance 原版</button>
+          <button id="btn-play" type="button" class="primary-btn">▶ 重頭播放完整戰鬥 (Space)</button>
+          <button id="btn-pause" type="button">⏸ 暫停 / 繼續</button>
+          <button id="btn-audio" type="button" class="active">🔊 音效開</button>
+          <button id="btn-reload" type="button" title="熱重載 public/dreamina_assets 最新即夢素材">🔄 熱重載即夢素材</button>
+        </div>
+      </header>
+
+      <nav id="mode-bar" class="mode-bar" aria-label="招式模式">
+        <span class="mode-label">招式模式</span>
+        <button type="button" data-mode="battle" class="mode-btn">🗺️ 棋盤實戰（機戰風）</button>
+        <button type="button" data-mode="modular" class="mode-btn">⚔️ 模組混搭（N+M）</button>
+        <button type="button" data-mode="ult" class="mode-btn active">⚡ 52s 大招</button>
+        <span id="combo-groups" class="combo-groups" hidden>
+          <span class="combo-grp"><b>機體 UNIT</b><button type="button" class="chip" data-unit="danyue">⚔️ 斷嶽</button><button type="button" class="chip" data-unit="azure">🎯 蒼穹零式</button><button type="button" class="chip" data-unit="bastion">🟡 鐵壁・金剛（巴隆）</button><button type="button" class="chip" data-unit="shadow">🩵 疾風・影刃（蓮）</button><button type="button" class="chip" data-unit="enemy">🔴 赫鴉・改（敵軍小兵）</button><button type="button" class="chip" data-unit="obsidian">🟣 黑曜（頭目）</button><button type="button" class="chip" data-unit="inferno">🔥 紅蓮（第2關頭目）</button></span>
+          <span class="combo-grp" id="atk-grp"><b>攻方固定片 ATK</b></span>
+          <span class="combo-grp" id="tgt-grp" hidden><b>守方機體 TARGET</b><button type="button" class="chip" data-tgt="danyue">⚔️ 斷嶽</button><button type="button" class="chip" data-tgt="azure">🎯 蒼穹零式</button><button type="button" class="chip" data-tgt="bastion">🟡 鐵壁・金剛</button><button type="button" class="chip" data-tgt="shadow">🩵 疾風・影刃</button></span>
+          <span class="combo-grp" id="foe-grp"><b>守方敵機 TARGET</b><button type="button" class="chip" data-foe="mob">🔴 赫鴉・改</button><button type="button" class="chip" data-foe="obsidian">🟣 黑曜（頭目）</button><button type="button" class="chip" data-foe="inferno">🔥 紅蓮（第2關頭目）</button></span>
+          <span class="combo-grp"><b>守方固定片 DEF</b><button type="button" class="chip" data-def="hit">受擊硬直</button><button type="button" class="chip" data-def="guard">護盾格擋</button><button type="button" class="chip" data-def="evade">噴射閃避</button></span>
+        </span>
+        <span id="chain-pill" class="chain-pill" hidden></span>
+      </nav>
+
+      <main class="theater-wrap">
+        <div class="screen-bezel">
+          <div class="canvas-wrap"><canvas id="battle-canvas" width="1280" height="720"></canvas><div id="board-ui" class="board-ui" hidden></div></div>
+          <div class="status-strip">
+            <span id="shot-indicator" class="shot-pill">ACT 1 ｜ 二頭身機體進場對峙 (右我左敵)</span>
+            <input id="timeline-slider" type="range" min="0" max="52" step="0.05" value="0" />
+            <span id="time-readout" class="time-pill">00.0s / 52s</span>
+            <span id="dreamina-pill" class="asset-pill">即夢 AI 素材載入中</span>
+          </div>
+        </div>
+
+        <div class="shot-bar" id="shot-buttons">
+          <button data-jump="0.0">01 二頭身進場</button>
+          <button data-jump="5.6">02 二頭身拔刀</button>
+          <button data-jump="9.2">03 黑畫面入動畫</button>
+          <button data-jump="10.2">04 怒吼＆太刀解放</button>
+          <button data-jump="17.5">05 鬼面紫電</button>
+          <button data-jump="22.4">06 白光柱擎天</button>
+          <button data-jump="27.2">07 原畫線稿咆哮</button>
+          <button data-jump="30.2">08 CRITICAL 37190</button>
+          <button data-jump="38.6">09 黑畫面返場</button>
+          <button data-jump="39.7">10 二頭身敵機爆炸</button>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
