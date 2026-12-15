@@ -10,32 +10,32 @@
    "files": {
     "ref": {
      "path": "assets_src/akebono/ref_akebono.png",
-     "status": "todo"
+     "status": "processed"
     },
     "portrait": {
      "path": "grok_assets/portrait_akebono_pilot.png",
-     "status": "todo"
+     "status": "processed"
     },
     "sd": {
      "path": "grok_assets/sd_akebono_idle.png",
-     "status": "todo"
+     "status": "processed"
     },
     "atk_feather": {
      "path": "grok_assets/atk_akebono_feather.mp4",
-     "status": "todo",
-     "vStart": null,
-     "vCut": null
+     "status": "processed",
+     "vStart": 2.0,
+     "vCut": 3.3
     },
     "atk_aurora": {
      "path": "grok_assets/atk_akebono_aurora.mp4",
-     "status": "todo",
-     "vStart": null,
-     "vCut": null
+     "status": "processed",
+     "vStart": 0.7,
+     "vCut": 3.7
     },
     "def_hit": {
      "path": "grok_assets/def_akebono_hit.mp4",
-     "status": "todo",
-     "vImpact": null
+     "status": "processed",
+     "vImpact": 1.5
     }
    },
    "review": null
@@ -238,32 +238,32 @@
    "files": {
     "ref": {
      "path": "assets_src/frostfang/ref_frostfang.png",
-     "status": "todo"
+     "status": "processed"
     },
     "portrait": {
      "path": "grok_assets/portrait_frostfang_pilot.png",
-     "status": "todo"
+     "status": "processed"
     },
     "sd": {
      "path": "grok_assets/sd_frostfang_idle.png",
-     "status": "todo"
+     "status": "processed"
     },
     "atk_claw": {
      "path": "grok_assets/atk_frostfang_claw.mp4",
-     "status": "todo",
-     "vStart": null,
-     "vCut": null
+     "status": "processed",
+     "vStart": 0.8,
+     "vCut": 1.7
     },
     "atk_shard": {
      "path": "grok_assets/atk_frostfang_shard.mp4",
-     "status": "todo",
-     "vStart": null,
-     "vCut": null
+     "status": "processed",
+     "vStart": 1.3,
+     "vCut": 2.3
     },
     "def_hit": {
      "path": "grok_assets/def_frostfang_hit.mp4",
-     "status": "todo",
-     "vImpact": null
+     "status": "processed",
+     "vImpact": 2.5
     }
    },
    "review": null
@@ -276,32 +276,32 @@
    "files": {
     "ref": {
      "path": "assets_src/rintou/ref_rintou.png",
-     "status": "todo"
+     "status": "processed"
     },
     "portrait": {
      "path": "grok_assets/portrait_rintou_pilot.png",
-     "status": "todo"
+     "status": "processed"
     },
     "sd": {
      "path": "grok_assets/sd_rintou_idle.png",
-     "status": "todo"
+     "status": "processed"
     },
     "atk_frostlance": {
      "path": "grok_assets/atk_rintou_frostlance.mp4",
-     "status": "todo",
-     "vStart": null,
-     "vCut": null
+     "status": "processed",
+     "vStart": 1.5,
+     "vCut": 3.0
     },
     "atk_spear": {
      "path": "grok_assets/atk_rintou_spear.mp4",
-     "status": "todo",
-     "vStart": null,
-     "vCut": null
+     "status": "processed",
+     "vStart": 3.3,
+     "vCut": 4.5
     },
     "def_hit": {
      "path": "grok_assets/def_rintou_hit.mp4",
-     "status": "todo",
-     "vImpact": null
+     "status": "processed",
+     "vImpact": 1.5
     }
    },
    "review": null
@@ -314,32 +314,32 @@
    "files": {
     "ref": {
      "path": "assets_src/hyoga/ref_hyoga.png",
-     "status": "todo"
+     "status": "processed"
     },
     "portrait": {
      "path": "grok_assets/portrait_hyoga.png",
-     "status": "todo"
+     "status": "processed"
     },
     "sd": {
      "path": "grok_assets/sd_hyoga_idle.png",
-     "status": "todo"
+     "status": "processed"
     },
     "atk_bite": {
      "path": "grok_assets/atk_hyoga_bite.mp4",
-     "status": "todo",
-     "vStart": null,
-     "vCut": null
+     "status": "processed",
+     "vStart": 2.5,
+     "vCut": 4.0
     },
     "atk_howl": {
      "path": "grok_assets/atk_hyoga_howl.mp4",
-     "status": "todo",
-     "vStart": null,
-     "vCut": null
+     "status": "processed",
+     "vStart": 1.0,
+     "vCut": 2.5
     },
     "def_hit": {
      "path": "grok_assets/def_hyoga_hit.mp4",
-     "status": "todo",
-     "vImpact": null
+     "status": "processed",
+     "vImpact": 1.2
     }
    },
    "review": null
@@ -352,32 +352,32 @@
    "files": {
     "ref": {
      "path": "assets_src/hyokaku/ref_hyokaku.png",
-     "status": "todo"
+     "status": "processed"
     },
     "portrait": {
      "path": "grok_assets/portrait_hyokaku.png",
-     "status": "todo"
+     "status": "processed"
     },
     "sd": {
      "path": "grok_assets/sd_hyokaku_idle.png",
-     "status": "todo"
+     "status": "processed"
     },
     "atk_claw": {
      "path": "grok_assets/atk_hyokaku_claw.mp4",
-     "status": "todo",
-     "vStart": null,
-     "vCut": null
+     "status": "processed",
+     "vStart": 1.5,
+     "vCut": 2.5
     },
     "atk_bubble": {
      "path": "grok_assets/atk_hyokaku_bubble.mp4",
-     "status": "todo",
-     "vStart": null,
-     "vCut": null
+     "status": "processed",
+     "vStart": 2.0,
+     "vCut": 3.0
     },
     "def_hit": {
      "path": "grok_assets/def_hyokaku_hit.mp4",
-     "status": "todo",
-     "vImpact": null
+     "status": "processed",
+     "vImpact": 1.5
     }
    },
    "review": null
@@ -1260,7 +1260,7 @@
  "scenes": {
   "bg_tactics_ice": {
    "path": "grok_assets/bg_tactics_ice.jpg",
-   "status": "todo"
+   "status": "processed"
   },
   "bg_tactics_storm": {
    "path": "grok_assets/bg_tactics_storm.jpg",
@@ -1284,7 +1284,7 @@
   },
   "obj_ark": {
    "path": "grok_assets/obj_ark.png",
-   "status": "todo"
+   "status": "processed"
   },
   "obj_tower": {
    "path": "grok_assets/obj_tower.png",

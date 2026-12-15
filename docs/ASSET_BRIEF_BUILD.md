@@ -1847,11 +1847,11 @@ The character on the left half of the frame, facing RIGHT, idles for about 1 sec
 
 | 批次 | id | 參考 | 頭像 | SD | 攻① | 攻② | 守 | 審圖 |
 |---|---|---|---|---|---|---|---|---|
-| A | akebono | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| A | rintou | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| A | frostfang | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| A | hyoga | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| A | hyokaku | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| A | akebono | ☑ | ☑ | ☑ | ☑ | ☑ | ☑ | ☐ |
+| A | rintou | ☑ | ☑ | ☑ | ☑ | ☑ | ☑ | ☐ |
+| A | frostfang | ☑ | ☑ | ☑ | ☑ | ☑ | ☑ | ☐ |
+| A | hyoga | ☑ | ☑ | ☑ | ☑ | ☑ | ☑ | ☐ |
+| A | hyokaku | ☑ | ☑ | ☑ | ☑ | ☑ | ☑ | ☐ |
 | B | hayate | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | B | kuroshio | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | B | shiden | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
@@ -1881,5 +1881,5 @@ The character on the left half of the frame, facing RIGHT, idles for about 1 sec
 | F | angelweapon | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | F | bosha | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 
-場景與物件：bg_tactics_ice ☐ bg_tactics_storm ☐ bg_tactics_canyon ☐ bg_tactics_moon ☐ bg_tactics_corridor ☐ bg_tactics_core ☐ obj_ark ☐ obj_tower ☐ obj_tower_captured ☐ obj_gate ☐ obj_barricade ☐ obj_barricade_broken ☐ obj_factory_core ☐ obj_reactor ☐ obj_reactor_broken ☐ obj_debris ☐ portrait_obsidian_kai_pilot ☐ portrait_inferno_kai_pilot ☐ combo_gai_gou ☐ combo_cutin_split ☐ form_change ☐ finale_dawn_strike ☐ ending_sunrise ☐
+場景與物件：bg_tactics_ice ☑ bg_tactics_storm ☐ bg_tactics_canyon ☐ bg_tactics_moon ☐ bg_tactics_corridor ☐ bg_tactics_core ☐ obj_ark ☑ obj_tower ☐ obj_tower_captured ☐ obj_gate ☐ obj_barricade ☐ obj_barricade_broken ☐ obj_factory_core ☐ obj_reactor ☐ obj_reactor_broken ☐ obj_debris ☐ portrait_obsidian_kai_pilot ☐ portrait_inferno_kai_pilot ☐ combo_gai_gou ☐ combo_cutin_split ☐ form_change ☐ finale_dawn_strike ☐ ending_sunrise ☐
 
