@@ -1,0 +1,1354 @@
+{
+ "version": 1,
+ "note": "paths relative to public/; status: todo/generated/processed/approved/rejected; see docs/ASSET_BRIEF_BUILD.md §7",
+ "units": {
+  "akebono": {
+   "name": "白羽・曙光",
+   "side": "ally",
+   "kind": "mecha",
+   "source": "路線圖 S3",
+   "files": {
+    "ref": {
+     "path": "assets_src/akebono/ref_akebono.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_akebono_pilot.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_akebono_idle.png",
+     "status": "todo"
+    },
+    "atk_feather": {
+     "path": "grok_assets/atk_akebono_feather.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_aurora": {
+     "path": "grok_assets/atk_akebono_aurora.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_akebono_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "hayate": {
+   "name": "蒼嵐・疾隼",
+   "side": "ally",
+   "kind": "mecha",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/hayate/ref_hayate.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_hayate_pilot.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_hayate_idle.png",
+     "status": "todo"
+    },
+    "atk_dive": {
+     "path": "grok_assets/atk_hayate_dive.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_windblade": {
+     "path": "grok_assets/atk_hayate_windblade.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_hayate_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "kuroshio": {
+   "name": "黒潮・海神",
+   "side": "ally",
+   "kind": "mecha",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/kuroshio/ref_kuroshio.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_kuroshio_pilot.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_kuroshio_idle.png",
+     "status": "todo"
+    },
+    "atk_torpedo": {
+     "path": "grok_assets/atk_kuroshio_torpedo.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_anchor": {
+     "path": "grok_assets/atk_kuroshio_anchor.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_kuroshio_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "garuga": {
+   "name": "岩竜・牙爾加",
+   "side": "ally",
+   "kind": "monster",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/garuga/ref_garuga.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_garuga.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_garuga_idle.png",
+     "status": "todo"
+    },
+    "atk_charge": {
+     "path": "grok_assets/atk_garuga_charge.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_breath": {
+     "path": "grok_assets/atk_garuga_breath.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_garuga_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "homura": {
+   "name": "焔舞・紅蓮華",
+   "side": "ally",
+   "kind": "mecha",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/homura/ref_homura.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_homura_pilot.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_homura_idle.png",
+     "status": "todo"
+    },
+    "atk_dualblade": {
+     "path": "grok_assets/atk_homura_dualblade.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_lionroar": {
+     "path": "grok_assets/atk_homura_lionroar.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_homura_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "noa": {
+   "name": "星詠・諾瓦",
+   "side": "ally",
+   "kind": "mecha",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/noa/ref_noa.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_noa_pilot.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_noa_idle.png",
+     "status": "todo"
+    },
+    "atk_starbeam": {
+     "path": "grok_assets/atk_noa_starbeam.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_gravityring": {
+     "path": "grok_assets/atk_noa_gravityring.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_noa_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "frostfang": {
+   "name": "霜牙獵兵",
+   "side": "enemy",
+   "kind": "mecha",
+   "source": "路線圖 S3",
+   "files": {
+    "ref": {
+     "path": "assets_src/frostfang/ref_frostfang.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_frostfang_pilot.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_frostfang_idle.png",
+     "status": "todo"
+    },
+    "atk_claw": {
+     "path": "grok_assets/atk_frostfang_claw.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_shard": {
+     "path": "grok_assets/atk_frostfang_shard.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_frostfang_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "rintou": {
+   "name": "冰獄騎士・凜冬",
+   "side": "enemy",
+   "kind": "mecha",
+   "source": "路線圖 S3",
+   "files": {
+    "ref": {
+     "path": "assets_src/rintou/ref_rintou.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_rintou_pilot.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_rintou_idle.png",
+     "status": "todo"
+    },
+    "atk_frostlance": {
+     "path": "grok_assets/atk_rintou_frostlance.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_spear": {
+     "path": "grok_assets/atk_rintou_spear.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_rintou_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "hyoga": {
+   "name": "冰牙狼",
+   "side": "enemy",
+   "kind": "monster",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/hyoga/ref_hyoga.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_hyoga.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_hyoga_idle.png",
+     "status": "todo"
+    },
+    "atk_bite": {
+     "path": "grok_assets/atk_hyoga_bite.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_howl": {
+     "path": "grok_assets/atk_hyoga_howl.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_hyoga_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "hyokaku": {
+   "name": "霜殼巨蟹",
+   "side": "enemy",
+   "kind": "monster",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/hyokaku/ref_hyokaku.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_hyokaku.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_hyokaku_idle.png",
+     "status": "todo"
+    },
+    "atk_claw": {
+     "path": "grok_assets/atk_hyokaku_claw.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_bubble": {
+     "path": "grok_assets/atk_hyokaku_bubble.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_hyokaku_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "raihayabusa": {
+   "name": "雷隼無人機",
+   "side": "enemy",
+   "kind": "mecha",
+   "source": "路線圖 S4",
+   "files": {
+    "ref": {
+     "path": "assets_src/raihayabusa/ref_raihayabusa.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_raihayabusa.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_raihayabusa_idle.png",
+     "status": "todo"
+    },
+    "atk_bolt": {
+     "path": "grok_assets/atk_raihayabusa_bolt.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_dive": {
+     "path": "grok_assets/atk_raihayabusa_dive.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_raihayabusa_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "shiden": {
+   "name": "雷皇機・紫電",
+   "side": "enemy",
+   "kind": "mecha",
+   "source": "路線圖 S4",
+   "files": {
+    "ref": {
+     "path": "assets_src/shiden/ref_shiden.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_shiden_pilot.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_shiden_idle.png",
+     "status": "todo"
+    },
+    "atk_plasmablade": {
+     "path": "grok_assets/atk_shiden_plasmablade.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_thunder": {
+     "path": "grok_assets/atk_shiden_thunder.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_shiden_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "raikurage": {
+   "name": "雷雲水母",
+   "side": "enemy",
+   "kind": "monster",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/raikurage/ref_raikurage.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_raikurage.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_raikurage_idle.png",
+     "status": "todo"
+    },
+    "atk_tentacle": {
+     "path": "grok_assets/atk_raikurage_tentacle.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_plasma": {
+     "path": "grok_assets/atk_raikurage_plasma.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_raikurage_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "arashiryuu": {
+   "name": "嵐翼龍",
+   "side": "enemy",
+   "kind": "dragon",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/arashiryuu/ref_arashiryuu.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_arashiryuu.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_arashiryuu_idle.png",
+     "status": "todo"
+    },
+    "atk_dive": {
+     "path": "grok_assets/atk_arashiryuu_dive.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_breath": {
+     "path": "grok_assets/atk_arashiryuu_breath.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_arashiryuu_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "siegegun": {
+   "name": "破城重砲",
+   "side": "enemy",
+   "kind": "mecha",
+   "source": "路線圖 S5",
+   "files": {
+    "ref": {
+     "path": "assets_src/siegegun/ref_siegegun.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_siegegun_pilot.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_siegegun_idle.png",
+     "status": "todo"
+    },
+    "atk_fire": {
+     "path": "grok_assets/atk_siegegun_fire.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_shotgun": {
+     "path": "grok_assets/atk_siegegun_shotgun.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_siegegun_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "houzan": {
+   "name": "要塞機・崩山",
+   "side": "enemy",
+   "kind": "mecha",
+   "source": "路線圖 S5",
+   "files": {
+    "ref": {
+     "path": "assets_src/houzan/ref_houzan.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_houzan_pilot.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_houzan_idle.png",
+     "status": "todo"
+    },
+    "atk_fist": {
+     "path": "grok_assets/atk_houzan_fist.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_cannon": {
+     "path": "grok_assets/atk_houzan_cannon.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_houzan_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "ganchu": {
+   "name": "掘岩蟲",
+   "side": "enemy",
+   "kind": "monster",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/ganchu/ref_ganchu.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_ganchu.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_ganchu_idle.png",
+     "status": "todo"
+    },
+    "atk_bite": {
+     "path": "grok_assets/atk_ganchu_bite.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_spike": {
+     "path": "grok_assets/atk_ganchu_spike.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_ganchu_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "hakugei": {
+   "name": "白鯨・改",
+   "side": "enemy",
+   "kind": "mecha",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/hakugei/ref_hakugei.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_hakugei_pilot.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_hakugei_idle.png",
+     "status": "todo"
+    },
+    "atk_broadside": {
+     "path": "grok_assets/atk_hakugei_broadside.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_ram": {
+     "path": "grok_assets/atk_hakugei_ram.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_hakugei_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "voidguard": {
+   "name": "虛空守衛",
+   "side": "enemy",
+   "kind": "mecha",
+   "source": "路線圖 S6",
+   "files": {
+    "ref": {
+     "path": "assets_src/voidguard/ref_voidguard.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_voidguard.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_voidguard_idle.png",
+     "status": "todo"
+    },
+    "atk_halberd": {
+     "path": "grok_assets/atk_voidguard_halberd.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_bolt": {
+     "path": "grok_assets/atk_voidguard_bolt.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_voidguard_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "abyss": {
+   "name": "深淵機獸・阿比斯",
+   "side": "enemy",
+   "kind": "biomech",
+   "source": "路線圖 S6",
+   "files": {
+    "ref": {
+     "path": "assets_src/abyss/ref_abyss.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_abyss.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_abyss_idle.png",
+     "status": "todo"
+    },
+    "atk_claw": {
+     "path": "grok_assets/atk_abyss_claw.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_collapse": {
+     "path": "grok_assets/atk_abyss_collapse.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_abyss_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "tsukigumo": {
+   "name": "月面蛛群",
+   "side": "enemy",
+   "kind": "swarm",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/tsukigumo/ref_tsukigumo.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_tsukigumo.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_tsukigumo_idle.png",
+     "status": "todo"
+    },
+    "atk_web": {
+     "path": "grok_assets/atk_tsukigumo_web.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_fang": {
+     "path": "grok_assets/atk_tsukigumo_fang.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_tsukigumo_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "kuuhachi": {
+   "name": "虛空蜂群",
+   "side": "enemy",
+   "kind": "swarm",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/kuuhachi/ref_kuuhachi.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_kuuhachi.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_kuuhachi_idle.png",
+     "status": "todo"
+    },
+    "atk_sting": {
+     "path": "grok_assets/atk_kuuhachi_sting.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_acid": {
+     "path": "grok_assets/atk_kuuhachi_acid.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_kuuhachi_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "getsuei": {
+   "name": "月影巨龍",
+   "side": "enemy",
+   "kind": "dragon",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/getsuei/ref_getsuei.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_getsuei.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_getsuei_idle.png",
+     "status": "todo"
+    },
+    "atk_tail": {
+     "path": "grok_assets/atk_getsuei_tail.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_breath": {
+     "path": "grok_assets/atk_getsuei_breath.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_getsuei_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "judgeeye": {
+   "name": "審判之眼",
+   "side": "enemy",
+   "kind": "mecha",
+   "source": "路線圖 S7",
+   "files": {
+    "ref": {
+     "path": "assets_src/judgeeye/ref_judgeeye.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_judgeeye.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_judgeeye_idle.png",
+     "status": "todo"
+    },
+    "atk_beam": {
+     "path": "grok_assets/atk_judgeeye_beam.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_flash": {
+     "path": "grok_assets/atk_judgeeye_flash.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_judgeeye_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "metatron": {
+   "name": "熾天使・梅塔特隆",
+   "side": "enemy",
+   "kind": "mecha",
+   "source": "路線圖 S7",
+   "files": {
+    "ref": {
+     "path": "assets_src/metatron/ref_metatron.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_metatron_pilot.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_metatron_idle.png",
+     "status": "todo"
+    },
+    "atk_wing": {
+     "path": "grok_assets/atk_metatron_wing.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_halo": {
+     "path": "grok_assets/atk_metatron_halo.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_metatron_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "kurogane": {
+   "name": "黑鐵屍骸兵",
+   "side": "enemy",
+   "kind": "biomech",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/kurogane/ref_kurogane.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_kurogane.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_kurogane_idle.png",
+     "status": "todo"
+    },
+    "atk_slash": {
+     "path": "grok_assets/atk_kurogane_slash.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_charge": {
+     "path": "grok_assets/atk_kurogane_charge.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_kurogane_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "shokushu": {
+   "name": "虛無觸手",
+   "side": "enemy",
+   "kind": "monster",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/shokushu/ref_shokushu.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_shokushu.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_shokushu_idle.png",
+     "status": "todo"
+    },
+    "atk_whip": {
+     "path": "grok_assets/atk_shokushu_whip.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_drain": {
+     "path": "grok_assets/atk_shokushu_drain.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_shokushu_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "angelweapon": {
+   "name": "天使兵器",
+   "side": "enemy",
+   "kind": "mecha",
+   "source": "路線圖 S8",
+   "files": {
+    "ref": {
+     "path": "assets_src/angelweapon/ref_angelweapon.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_angelweapon.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_angelweapon_idle.png",
+     "status": "todo"
+    },
+    "atk_spear": {
+     "path": "grok_assets/atk_angelweapon_spear.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_bolt": {
+     "path": "grok_assets/atk_angelweapon_bolt.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_angelweapon_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "tensu1": {
+   "name": "天樞 形態 I 神諭",
+   "side": "enemy",
+   "kind": "mecha",
+   "source": "路線圖 S8",
+   "files": {
+    "ref": {
+     "path": "assets_src/tensu1/ref_tensu1.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_tensu1_pilot.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_tensu1_idle.png",
+     "status": "todo"
+    },
+    "atk_beam": {
+     "path": "grok_assets/atk_tensu1_beam.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_cross": {
+     "path": "grok_assets/atk_tensu1_cross.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_tensu1_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "tensu2": {
+   "name": "天樞 形態 II 熾焰",
+   "side": "enemy",
+   "kind": "mecha",
+   "source": "路線圖 S8",
+   "files": {
+    "ref": {
+     "path": "assets_src/tensu2/ref_tensu2.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_tensu2.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_tensu2_idle.png",
+     "status": "todo"
+    },
+    "atk_slash": {
+     "path": "grok_assets/atk_tensu2_slash.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_rowcannon": {
+     "path": "grok_assets/atk_tensu2_rowcannon.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_tensu2_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "tensu3": {
+   "name": "天樞 形態 III 零",
+   "side": "enemy",
+   "kind": "mecha",
+   "source": "路線圖 S8",
+   "files": {
+    "ref": {
+     "path": "assets_src/tensu3/ref_tensu3.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_tensu3.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_tensu3_idle.png",
+     "status": "todo"
+    },
+    "atk_pulse": {
+     "path": "grok_assets/atk_tensu3_pulse.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_reset": {
+     "path": "grok_assets/atk_tensu3_reset.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_tensu3_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "bosha": {
+   "name": "星骸巨獸",
+   "side": "enemy",
+   "kind": "monster",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/bosha/ref_bosha.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_bosha.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_bosha_idle.png",
+     "status": "todo"
+    },
+    "atk_stomp": {
+     "path": "grok_assets/atk_bosha_stomp.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_storm": {
+     "path": "grok_assets/atk_bosha_storm.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_bosha_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  },
+  "bosou": {
+   "name": "母巢",
+   "side": "enemy",
+   "kind": "biomech",
+   "source": "新增",
+   "files": {
+    "ref": {
+     "path": "assets_src/bosou/ref_bosou.png",
+     "status": "todo"
+    },
+    "portrait": {
+     "path": "grok_assets/portrait_bosou.png",
+     "status": "todo"
+    },
+    "sd": {
+     "path": "grok_assets/sd_bosou_idle.png",
+     "status": "todo"
+    },
+    "atk_hatch": {
+     "path": "grok_assets/atk_bosou_hatch.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "atk_acidrain": {
+     "path": "grok_assets/atk_bosou_acidrain.mp4",
+     "status": "todo",
+     "vStart": null,
+     "vCut": null
+    },
+    "def_hit": {
+     "path": "grok_assets/def_bosou_hit.mp4",
+     "status": "todo",
+     "vImpact": null
+    }
+   },
+   "review": null
+  }
+ },
+ "scenes": {
+  "bg_tactics_ice": {
+   "path": "grok_assets/bg_tactics_ice.jpg",
+   "status": "todo"
+  },
+  "bg_tactics_storm": {
+   "path": "grok_assets/bg_tactics_storm.jpg",
+   "status": "todo"
+  },
+  "bg_tactics_canyon": {
+   "path": "grok_assets/bg_tactics_canyon.jpg",
+   "status": "todo"
+  },
+  "bg_tactics_moon": {
+   "path": "grok_assets/bg_tactics_moon.jpg",
+   "status": "todo"
+  },
+  "bg_tactics_corridor": {
+   "path": "grok_assets/bg_tactics_corridor.jpg",
+   "status": "todo"
+  },
+  "bg_tactics_core": {
+   "path": "grok_assets/bg_tactics_core.jpg",
+   "status": "todo"
+  },
+  "obj_ark": {
+   "path": "grok_assets/obj_ark.png",
+   "status": "todo"
+  },
+  "obj_tower": {
+   "path": "grok_assets/obj_tower.png",
+   "status": "todo"
+  },
+  "obj_tower_captured": {
+   "path": "grok_assets/obj_tower_captured.png",
+   "status": "todo"
+  },
+  "obj_gate": {
+   "path": "grok_assets/obj_gate.png",
+   "status": "todo"
+  },
+  "obj_barricade": {
+   "path": "grok_assets/obj_barricade.png",
+   "status": "todo"
+  },
+  "obj_barricade_broken": {
+   "path": "grok_assets/obj_barricade_broken.png",
+   "status": "todo"
+  },
+  "obj_factory_core": {
+   "path": "grok_assets/obj_factory_core.png",
+   "status": "todo"
+  },
+  "obj_reactor": {
+   "path": "grok_assets/obj_reactor.png",
+   "status": "todo"
+  },
+  "obj_reactor_broken": {
+   "path": "grok_assets/obj_reactor_broken.png",
+   "status": "todo"
+  },
+  "obj_debris": {
+   "path": "grok_assets/obj_debris.png",
+   "status": "todo"
+  },
+  "portrait_obsidian_kai_pilot": {
+   "path": "grok_assets/portrait_obsidian_kai_pilot.png",
+   "status": "todo"
+  },
+  "portrait_inferno_kai_pilot": {
+   "path": "grok_assets/portrait_inferno_kai_pilot.png",
+   "status": "todo"
+  },
+  "combo_gai_gou": {
+   "path": "grok_assets/combo_gai_gou.mp4",
+   "status": "todo"
+  },
+  "combo_cutin_split": {
+   "path": "grok_assets/combo_cutin_split.png",
+   "status": "todo"
+  },
+  "form_change": {
+   "path": "grok_assets/form_change.mp4",
+   "status": "todo"
+  },
+  "finale_dawn_strike": {
+   "path": "grok_assets/finale_dawn_strike.mp4",
+   "status": "todo"
+  },
+  "ending_sunrise": {
+   "path": "grok_assets/ending_sunrise.jpg",
+   "status": "todo"
+  }
+ }
+}

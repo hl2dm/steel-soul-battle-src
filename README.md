@@ -2,6 +2,7 @@
 
 > **線上試玩**：https://hl2dm.github.io/steel-soul-grok-play/
 > **接手開發請先讀**：[HANDOFF.md](HANDOFF.md)（執行/建置/發布、架構、硬性規則、已知問題）
+> **素材量產工單（Build大師）**：[docs/ASSET_BRIEF_BUILD.md](docs/ASSET_BRIEF_BUILD.md)（新我方 6 名、新敵方 27 個設計含怪物，圖片／動畫規格、提示詞、配音表、批次與進度表）
 > **後續關卡規劃**：[docs/STAGES_ROADMAP.md](docs/STAGES_ROADMAP.md)（第 2 關平衡＋第 3～8 關完整設計、地圖、素材提示詞、配音表、施工順序）
 > **QA 腳本**：[tools/qa/](tools/qa/README.md)（cut-in 時序驗證、語音正規化、截圖驗證）
 

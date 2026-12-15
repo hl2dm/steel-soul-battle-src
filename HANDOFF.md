@@ -2,6 +2,7 @@
 
 > 線上版：https://hl2dm.github.io/steel-soul-grok-play/ （`?mode=battle` 棋盤實戰、`?mode=modular` 攻守混搭、`?mode=ult` 52 秒大招）
 > 後續關卡企劃：[docs/STAGES_ROADMAP.md](docs/STAGES_ROADMAP.md)（第 3～8 關，含地圖、數值、素材提示詞、配音表、驗收測試）
+> 素材量產工單（圖片／動畫大量製作）：[docs/ASSET_BRIEF_BUILD.md](docs/ASSET_BRIEF_BUILD.md)
 > 第 2 關原始設計（GPT 6.3 astra）：[docs/gpt63_stage2_design.md](docs/gpt63_stage2_design.md)
 
 ---
